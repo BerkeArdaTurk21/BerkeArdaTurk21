@@ -14,14 +14,56 @@ I like taking a real dataset all the way to an honest answer: a simple baseline 
 
 ## Projects
 
-| Project | Description | Result | Stack |
-|---|---|---|---|
-| [foldsafe](https://github.com/BerkeArdaTurk21/foldsafe) | Static analyzer and agent skill that catch data leakage in ML code | Pre-alpha: 4 rules, runs on scripts and notebooks | Python |
-| [Kaggle Titanic](https://github.com/BerkeArdaTurk21/kaggle-titanic) | End-to-end tabular ML with leak-free pipelines and nested cross-validation | Kaggle 0.794, CV 0.841 | scikit-learn, XGBoost |
-| [Churn SHAP Dashboard](https://github.com/BerkeArdaTurk21/customer-churn-shap-dashboard) | Churn model with a SHAP explanation for every prediction, served as an app | ROC-AUC 0.84, recall 79% | XGBoost, SHAP, Streamlit |
-| [Stock Sentiment Predictor](https://github.com/BerkeArdaTurk21/Stock-Sentiment-Predictor) | Three-class sentiment on 4,846 financial news headlines | 74.5% accuracy (baseline 59.4%) | scikit-learn, TF-IDF |
-| [EconoScope](https://github.com/BerkeArdaTurk21/EconoScope) | Exploratory analysis of inflation in 212 countries, 1970-2022 | 5 inflation measures compared | pandas, Matplotlib |
-| [Python RoadMap](https://github.com/BerkeArdaTurk21/Python-RoadMap) | Eight weeks of daily Python lessons with quizzes and exercises | 63 lessons, 4 projects | Python |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BerkeArdaTurk21/foldsafe"><img src="assets/covers/foldsafe.svg" alt="foldsafe cover: a leaking scaler.fit line flagged by static analysis" width="100%"></a>
+      <h3><a href="https://github.com/BerkeArdaTurk21/foldsafe">foldsafe</a></h3>
+      Static analyzer and agent skill that catch data leakage in ML code.<br>
+      <b>Pre-alpha:</b> 4 rules, runs on scripts and notebooks<br>
+      <sub>Python</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BerkeArdaTurk21/kaggle-titanic"><img src="assets/covers/kaggle-titanic.svg" alt="Kaggle Titanic cover: cross-validation accuracy of five models" width="100%"></a>
+      <h3><a href="https://github.com/BerkeArdaTurk21/kaggle-titanic">Kaggle Titanic</a></h3>
+      End-to-end tabular ML with leak-free pipelines and nested cross-validation.<br>
+      <b>Kaggle 0.794</b>, CV 0.841<br>
+      <sub>scikit-learn · XGBoost</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BerkeArdaTurk21/customer-churn-shap-dashboard"><img src="assets/covers/churn-shap.svg" alt="Churn SHAP Dashboard cover: SHAP waterfall for one customer" width="100%"></a>
+      <h3><a href="https://github.com/BerkeArdaTurk21/customer-churn-shap-dashboard">Churn SHAP Dashboard</a></h3>
+      Churn model with a SHAP explanation for every prediction, served as an app.<br>
+      <b>ROC-AUC 0.84</b>, recall 79%<br>
+      <sub>XGBoost · SHAP · Streamlit</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BerkeArdaTurk21/Stock-Sentiment-Predictor"><img src="assets/covers/stock-sentiment.svg" alt="Stock Sentiment Predictor cover: price candles with sentiment bars" width="100%"></a>
+      <h3><a href="https://github.com/BerkeArdaTurk21/Stock-Sentiment-Predictor">Stock Sentiment Predictor</a></h3>
+      Three-class sentiment on 4,846 financial news headlines.<br>
+      <b>74.5% accuracy</b> (baseline 59.4%)<br>
+      <sub>scikit-learn · TF-IDF</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BerkeArdaTurk21/EconoScope"><img src="assets/covers/econoscope.svg" alt="EconoScope cover: inflation lines for four economies, 1970 to 2022" width="100%"></a>
+      <h3><a href="https://github.com/BerkeArdaTurk21/EconoScope">EconoScope</a></h3>
+      Exploratory analysis of inflation in 212 countries, 1970-2022.<br>
+      <b>5 inflation measures</b> compared<br>
+      <sub>pandas · Matplotlib</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BerkeArdaTurk21/Python-RoadMap"><img src="assets/covers/python-roadmap.svg" alt="Python RoadMap cover: four learning stages on a path" width="100%"></a>
+      <h3><a href="https://github.com/BerkeArdaTurk21/Python-RoadMap">Python RoadMap</a></h3>
+      Eight weeks of daily Python lessons with quizzes and exercises.<br>
+      <b>63 lessons</b>, 4 projects<br>
+      <sub>Python</sub>
+    </td>
+  </tr>
+</table>
 
 ## Skills
 
